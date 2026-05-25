@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body {
+    background-color: #241506;
+}
+
+nav {
+    height: 70px;
+    width: 100%;
+    background-color: #38240D;
+   nav {
+    border-bottom: 1px solid rgba(232, 201, 126, 0.15);
+}
+    border-radius: 10px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 32px;
+    list-style: none;
+}
+
+.brand {
+    color: #e8c97e;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-right: auto;    /* yeh baaki links ko right push karta hai */
+    letter-spacing: 0.5px;
+}
+
+.links {
+    display: flex;
+    gap: 8px;
+}
+
+.links a {
+    color: #d4b896;
+    font-size: 14px;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.links a:hover {
+    color: #ffffff;
+    background: rgba(232, 201, 126, 0.15);  /* yeh change karo */
+    border-radius: 6px;
+}
+
+.links a:hover {
+    color: #ffffff;
+    background: rgba(255,255,255,0.05);
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    
+    gap: 10px;
+
+}
+
+#div1 {
+    height: 600px;
+    width: 550px;
+    border: #d4b896 1px solid;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-color: #231408;
+    border: 1px solid rgba(232, 201, 126, 0.20);
+    background: rgba(232,201,126,0.12); /* golden 12% opacity */
+border-radius: 20px;                /* pill shape */
+letter-spacing: 1.5px;              /* letters ke beech space — premium feel */
+text-transform: uppercase;    /* chhote ko bade mein */
+}
+
+
+
+
+#div2 {
+     height: 600px;
+    width: 900px;
+    border: #d4b896 1px solid;
+    margin-top: 20px;
+    margin-right: 40px;
+    border-radius: 10px;
+     background-color: #231408;
+    border: 1px solid rgba(232, 201, 126, 0.20);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-image: url(coffe.jpg);
+    background-size: cover;
+
+    #div3 {
+        height: 60px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        background-color: #d4b896;
+    }
+
+}
+
+h1{
+    display: inline-block;
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 30px;
+    color: white;
+    height: 30px;
+    width: 100%;
+    color: rgba(232,201,126,0.45); /* same golden but 45% opacity — dimmed */
+
+    
+}
+
+p{
+    color: white;
+    padding: 10px;
+    font-size: 15px;      /* bada aur impactful */
+color: #e8c97e;       /* golden — heading highlight */
+letter-spacing: 0.5px;
+text-align: justify;
+}
